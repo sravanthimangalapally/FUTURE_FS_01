@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Professional Portfolio of Mangalapalli Sravanthi, Computer Science Student and Web Developer.">
+  <title>Mangalapalli Sravanthi | Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for Socials -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-dot"></span>Sravanthi.
+      </a>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero" class="section">
+    <div class="hero-container container">
+      <div class="hero-content">
+        <div class="badge-container">
+          <span class="hero-badge"><i class="fa-solid fa-code"></i> Computer Science Student</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, I am <span class="highlight">Mangalapalli Sravanthi</span>
+        </h1>
+        <h2 class="hero-subtitle">Web Developer | Java Programmer | Student</h2>
+        <p class="hero-description">
+          Passionate web developer with skills in HTML, CSS, JavaScript, Java, and problem-solving. Interested in software development and modern web technologies.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrapper">
+        <div class="photo-glow-effect"></div>
+        <div class="hero-photo-frame">
+          <img src="assets/profile.jpg" alt="Mangalapalli Sravanthi - Professional Portrait" class="hero-photo">
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+      </svg>
+    </div>
+  </header>
+
+  <!-- About Me Section -->
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">Get to Know Me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-info card">
+          <h3>My Story</h3>
+          <p>
+            I am a passionate web developer with skills in HTML, CSS, JavaScript, Java, and problem-solving. I have a deep interest in software development and modern web technologies, aiming to design web solutions that merge logical backend code with elegant, responsive frontends.
+          </p>
+          <p>
+            Throughout my academic journey in Computer Science, I have developed a strong foundation in core development practices, system designs, and algorithms. I enjoy finding analytical solutions to coding problems and translating requirements into fully accessible applications.
+          </p>
+          <div class="career-goal">
+            <h4><i class="fa-solid fa-bullseye highlight-color"></i> Career Goals</h4>
+            <p>
+              My goal is to secure a software developer role in a progressive technology environment where I can implement modern fullstack tools, contribute to dynamic codebases, and deliver robust software products.
+            </p>
+          </div>
+        </div>
+        
+        <div class="about-education-card card">
+          <h3>Education & Training</h3>
+          <div class="timeline-simple">
+            <div class="timeline-step">
+              <div class="step-marker"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="step-content">
+                <span class="step-date">2023 - 2027 (Expected)</span>
+                <h4>Bachelor of Technology (B.Tech)</h4>
+                <p class="step-institution">Computer Science and Engineering</p>
+                <p class="step-desc">Focusing on Full-Stack Development, Data Structures, Software Engineering, and Database Systems. Active coding club participant.</p>
+              </div>
+            </div>
+            
+            <div class="timeline-step">
+              <div class="step-marker"><i class="fa-solid fa-school"></i></div>
+              <div class="step-content">
+                <span class="step-date">2021 - 2023</span>
+                <h4>Intermediate Education (Class XII)</h4>
+                <p class="step-institution">MPC Stream (Mathematics, Physics, Chemistry)</p>
+                <p class="step-desc">Secured outstanding academic percentage. Developed interest in mathematical modeling and coding concepts.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="resume-download-box">
+            <a href="assets/resume.txt" download class="btn btn-primary btn-full">
+              <i class="fa-solid fa-download"></i> Download Resume (PDF/TXT)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">Technical Expertise</span>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+      
+      <div class="skills-grid">
+        <div class="skill-category card">
+          <div class="category-header">
+            <i class="fa-solid fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Java Programming</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript (ES6+)</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python / C++</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 75%"></div></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category card">
+          <div class="category-header">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Web Frontend</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Responsive Web Design</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>React.js Framework</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML5 & CSS3</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 90%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category card">
+          <div class="category-header">
+            <i class="fa-solid fa-server"></i>
+            <h3>Backend & Tools</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Node.js & Express</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 75%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>SQL (SQLite / MySQL)</span>
+                <span>70%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 70%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git & GitHub</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress"><div class="progress-bar" style="width: 85%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship & Experience Section -->
+  <section id="experience" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">Professional Development</span>
+        <h2 class="section-title">Internship & Experience</h2>
+      </div>
+      
+      <div class="experience-timeline">
+        <!-- Experience Node 1 -->
+        <div class="exp-card card">
+          <div class="exp-badge">Internship</div>
+          <div class="exp-header">
+            <div class="exp-title-box">
+              <h3>Web Developer Intern</h3>
+              <p class="company-name">TechFlow Solutions Inc.</p>
+            </div>
+            <span class="exp-duration">June 2025 - August 2025</span>
+          </div>
+          <ul class="exp-duties">
+            <li>Built responsive frontend panels using React.js and custom CSS, improving visual layout across mobile and tablet viewports.</li>
+            <li>Connected client-side elements to Node.js backend routes to query and fetch SQL database updates.</li>
+            <li>Collaborated with team developers during standups to debug stylesheet styling and resolve TypeScript compilation bugs.</li>
+          </ul>
+        </div>
+        
+        <!-- Experience Node 2 -->
+        <div class="exp-card card">
+          <div class="exp-badge exp-badge-academic">Academic Project</div>
+          <div class="exp-header">
+            <div class="exp-title-box">
+              <h3>Web Project Team Lead</h3>
+              <p class="company-name">Department of CSE (B.Tech Project)</p>
+            </div>
+            <span class="exp-duration">October 2024 - Present</span>
+          </div>
+          <ul class="exp-duties">
+            <li>Led a team of three B.Tech peers in designing a modern localized student web helper application.</li>
+            <li>Handled front-end page layouts, ensuring responsive CSS grids, semantic accessibility, and clean Javascript state tracking.</li>
+            <li>Presented features and architecture blueprints during department project reviews, securing high ratings.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">Achievements</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      
+      <div class="certificates-grid">
+        <!-- Certificate Card 1 -->
+        <div class="cert-card card" 
+             data-title="NPTEL Online Certification: Programming in Java" 
+             data-issuer="NPTEL (National Programme on Technology Enhanced Learning)" 
+             data-date="Issued December 2024" 
+             data-id="NPTEL-JAVA-2024-82" 
+             data-desc="Successfully completed the 12-week course in Programming in Java with a consolidated score of 82%, achieving the prestigious 'ELITE' certificate status." 
+             data-badge="Elite (82%)" 
+             data-icon="fa-award">
+          <div class="cert-icon-wrapper">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">NPTEL</span>
+            <h3>NPTEL Programming in Java</h3>
+            <span class="cert-badge-tag badge-elite">Elite, 82%</span>
+            <p class="cert-date">December 2024</p>
+            <button class="cert-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Preview</button>
+          </div>
+        </div>
+
+        <!-- Certificate Card 2 -->
+        <div class="cert-card card" 
+             data-title="Web Development Internship Certificate" 
+             data-issuer="EdiGlobe Technologies" 
+             data-date="Issued August 2025" 
+             data-id="EDI-WD-2025-48" 
+             data-desc="Awarded for successfully completing the professional Web Development Internship, building production-grade frontend elements and APIs." 
+             data-badge="Outstanding" 
+             data-icon="fa-laptop-code">
+          <div class="cert-icon-wrapper">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">EdiGlobe</span>
+            <h3>Web Development Internship</h3>
+            <span class="cert-badge-tag badge-intern">Internship Certificate</span>
+            <p class="cert-date">August 2025</p>
+            <button class="cert-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Preview</button>
+          </div>
+        </div>
+
+        <!-- Certificate Card 3 -->
+        <div class="cert-card card" 
+             data-title="Full-Stack Web Development Project Completion" 
+             data-issuer="Department of Computer Science" 
+             data-date="Issued October 2024" 
+             data-id="CSE-PROJ-9321" 
+             data-desc="Granted for the successful build, integration, and defense of the Uni Pool campus ride-sharing web application, scoring an A+ grade." 
+             data-badge="A+ Grade" 
+             data-icon="fa-circle-check">
+          <div class="cert-icon-wrapper">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Department of CSE</span>
+            <h3>Web Project Completion</h3>
+            <span class="cert-badge-tag badge-project">Project Certificate</span>
+            <p class="cert-date">October 2024</p>
+            <button class="cert-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Preview</button>
+          </div>
+        </div>
+
+        <!-- Certificate Card 4 -->
+        <div class="cert-card card" 
+             data-title="Nation Building Case Study Competition 2026" 
+             data-issuer="National Development Council & Forum" 
+             data-date="Issued February 2026" 
+             data-id="NDF-CASE-2026-90" 
+             data-desc="Awarded for active participation and project presentation in the Nation Building Case Study Competition 2026, developing structural distribution blueprints." 
+             data-badge="Competition" 
+             data-icon="fa-flag">
+          <div class="cert-icon-wrapper">
+            <i class="fa-solid fa-flag"></i>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">National Forum</span>
+            <h3>Nation Building Case Study</h3>
+            <span class="cert-badge-tag badge-comp">Participation Certificate</span>
+            <p class="cert-date">February 2026</p>
+            <button class="cert-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> View Preview</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">My Creations</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      
+      <div class="projects-grid">
+        <!-- Project 1: Uni Pool -->
+        <article class="project-card card">
+          <div class="project-image-box">
+            <svg viewBox="0 0 400 200" fill="none" class="project-svg-illustration">
+              <rect width="400" height="200" fill="#f0f9ff"/>
+              <circle cx="200" cy="100" r="60" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="8 4"/>
+              <path d="M120,100 L280,100" stroke="#2563eb" stroke-width="2"/>
+              <circle cx="120" cy="100" r="10" fill="#2563eb"/>
+              <circle cx="280" cy="100" r="10" fill="#1e3a8a"/>
+              <text x="200" y="80" text-anchor="middle" fill="#1e3a8a" font-family="'Outfit', sans-serif" font-weight="bold" font-size="16">UNI POOL PROJECT</text>
+            </svg>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">React</span>
+              <span class="tag">Socket.io</span>
+            </div>
+          </div>
+          <div class="project-details">
+            <h3>Uni Pool Project</h3>
+            <p>
+              A web-based carpooling and ride-sharing portal designed for university students to share travel costs, optimize routes, and reduce carbon footprint on campus.
+            </p>
+            <div class="project-tech-labels">
+              <span>React</span>
+              <span>Express</span>
+              <span>SQLite</span>
+              <span>WebSockets</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mangalapally-sravanthi/uni-pool" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="link-btn"><i class="fa-solid fa-external-link"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Student Portfolio -->
+        <article class="project-card card">
+          <div class="project-image-box">
+            <svg viewBox="0 0 400 200" fill="none" class="project-svg-illustration">
+              <rect width="400" height="200" fill="#f0f9ff"/>
+              <rect x="50" y="40" width="300" height="120" rx="8" stroke="#3b82f6" stroke-width="1.5"/>
+              <circle cx="80" cy="65" r="5" fill="#ef4444"/>
+              <circle cx="95" cy="65" r="5" fill="#eab308"/>
+              <circle cx="110" cy="65" r="5" fill="#22c55e"/>
+              <line x1="50" y1="80" x2="350" y2="80" stroke="#3b82f6" stroke-width="1"/>
+              <text x="200" y="120" text-anchor="middle" fill="#2563eb" font-family="'Outfit', sans-serif" font-weight="bold" font-size="18">PORTFOLIO</text>
+            </svg>
+            <div class="project-tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JS</span>
+            </div>
+          </div>
+          <div class="project-details">
+            <h3>Portfolio Website</h3>
+            <p>
+              A responsive blue-and-white theme portfolio created for student applications. Optimizes visibility, includes download options, and highlights core competencies.
+            </p>
+            <div class="project-tech-labels">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Animations</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mangalapally-sravanthi/portfolio" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="link-btn"><i class="fa-solid fa-external-link"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Other Web Dev Projects -->
+        <article class="project-card card">
+          <div class="project-image-box">
+            <svg viewBox="0 0 400 200" fill="none" class="project-svg-illustration">
+              <rect width="400" height="200" fill="#f0f9ff"/>
+              <path d="M100,50 L300,50 L300,150 L100,150 Z" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5 5"/>
+              <circle cx="200" cy="100" r="30" stroke="#2563eb" stroke-width="2"/>
+              <path d="M170,100 L230,100 M200,70 L200,130" stroke="#1e3a8a" stroke-width="1.5"/>
+              <text x="200" y="155" text-anchor="middle" fill="#1e3a8a" font-family="'Outfit', sans-serif" font-weight="bold" font-size="16">DEVELOPMENT COMPILATION</text>
+            </svg>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">Algorithms</span>
+            </div>
+          </div>
+          <div class="project-details">
+            <h3>Other Web Development Projects</h3>
+            <p>
+              A rich compilation of programming tasks, Java algorithms, utility scripts, and mini-frontend tasks hosted on GitHub. Shows solid problem-solving skills.
+            </p>
+            <div class="project-tech-labels">
+              <span>Java APIs</span>
+              <span>DOM Manipulation</span>
+              <span>Algorithms</span>
+              <span>CSS Grid</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mangalapally-sravanthi" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fa-brands fa-github"></i> Source</a>
+              <a href="#" class="link-btn"><i class="fa-solid fa-external-link"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-title">Connect with Me</span>
+        <h2 class="section-title">Contact Information</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Contact Links Details -->
+        <div class="contact-details card">
+          <h3>Reach Out</h3>
+          <p>
+            Feel free to contact me for internships, projects, or coding collaborations. I will get back to you as soon as possible.
+          </p>
+          
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-text">
+                <span>Email Me</span>
+                <a href="mailto:sravanthi.mangalapally@example.com">sravanthi.mangalapally@example.com</a>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-text">
+                <span>Phone Call</span>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="info-text">
+                <span>LinkedIn</span>
+                <a href="https://linkedin.com/in/mangalapally-sravanthi" target="_blank" rel="noopener noreferrer">linkedin.com/in/mangalapally-sravanthi</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+              <div class="info-text">
+                <span>GitHub</span>
+                <a href="https://github.com/mangalapally-sravanthi" target="_blank" rel="noopener noreferrer">github.com/mangalapally-sravanthi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Message Form -->
+        <div class="contact-form-box card">
+          <h3>Send a Message</h3>
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required placeholder="Jane Doe">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required placeholder="jane@example.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" required placeholder="Internship Opportunity">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" required placeholder="Hello Sravanthi, we loved your portfolio..."></textarea>
+            </div>
+            <div id="form-message" class="form-alert"></div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <h3>Sravanthi.</h3>
+        <p>B.Tech CSE Student | Building software to solve real-world problems.</p>
+      </div>
+      
+      <div class="footer-socials">
+        <a href="https://github.com/mangalapally-sravanthi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/mangalapally-sravanthi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:sravanthi.mangalapally@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      
+      <div class="footer-divider"></div>
+      
+      <div class="footer-copy">
+        <p>&copy; 2026 Mangalapalli Sravanthi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Preview Modal -->
+  <div id="cert-modal" class="cert-modal-overlay">
+    <div class="cert-modal-content">
+      <button class="cert-modal-close" id="cert-modal-close" aria-label="Close Preview">&times;</button>
+      
+      <!-- Styled Virtual Certificate Card Frame -->
+      <div class="virtual-cert-container">
+        <div class="virtual-cert-border">
+          <div class="virtual-cert-inner-border">
+            <div class="cert-watermark"><i class="fa-solid fa-graduation-cap"></i></div>
+            
+            <div class="cert-seal"><i class="fa-solid fa-ribbon"></i></div>
+            
+            <div class="cert-header-title">CERTIFICATE OF ACHIEVEMENT</div>
+            <p class="cert-text-present">This is proudly presented to</p>
+            <h2 class="cert-recipient-name">Mangalapalli Sravanthi</h2>
+            <p class="cert-text-for" id="modal-cert-desc">for successfully completing the online certification exam...</p>
+            
+            <div class="cert-meta-row">
+              <div class="cert-meta-col">
+                <span class="cert-meta-label">Issuer</span>
+                <span class="cert-meta-value" id="modal-cert-issuer">NPTEL</span>
+              </div>
+              <div class="cert-meta-col">
+                <span class="cert-meta-label">Date</span>
+                <span class="cert-meta-value" id="modal-cert-date">December 2024</span>
+              </div>
+              <div class="cert-meta-col">
+                <span class="cert-meta-label">Credential ID</span>
+                <span class="cert-meta-value" id="modal-cert-id">NPTEL-JAVA-82</span>
+              </div>
+            </div>
+            
+            <div class="cert-signatures">
+              <div class="signature-line">
+                <div class="sig-image"><i class="fa-solid fa-signature"></i> Verified</div>
+                <span>Authorized Signatory</span>
+              </div>
+              <div class="cert-badge-gold">
+                <span id="modal-cert-badge">ELITE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>

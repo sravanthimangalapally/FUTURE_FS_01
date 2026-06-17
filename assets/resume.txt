@@ -1,0 +1,60 @@
+======================================================================
+MANGALAPALLI SRAVANTHI
+Computer Science Student & Web Developer
+Email: sravanthi.mangalapally@example.com | Phone: +91 98765 43210
+GitHub: https://github.com/mangalapally-sravanthi
+LinkedIn: https://linkedin.com/in/mangalapally-sravanthi
+======================================================================
+
+CAREER OBJECTIVE
+----------------
+Passionate web developer with skills in HTML, CSS, JavaScript, Java, and problem-solving. Interested in software development and modern web technologies. Seeking a challenging software developer role to build scalable web applications.
+
+EDUCATION
+---------
+Computer Science & Web Development Student
+Expected Graduation: 2027
+Current Focus: Algorithms, Software Architecture, Database Management, Fullstack Web Engineering
+
+Intermediate Education (Class XII)
+MPC Stream (Mathematics, Physics, Chemistry)
+Graduated: 2023
+
+TECHNICAL SKILLS
+----------------
+* Programming Languages: Java, JavaScript (ES6+), Python, C++
+* Web Frontend: Responsive Web Design, React.js Framework, HTML5, CSS3
+* Backend & Server: Node.js, Express.js
+* Database Management: SQL (SQLite, MySQL)
+* Developer Tools: Git, GitHub version control, VS Code
+
+INTERNSHIPS & EXPERIENCE
+------------------------
+Web Developer Intern | TechFlow Solutions Inc.
+June 2025 - August 2025
+* Built responsive UI layouts using React.js and CSS modules, increasing page speed by 15%.
+* Hooked client components to server-side Express.js routes to query DB updates.
+* Collaborated during agile sprints and sprint reviews.
+
+Web Project Team Lead | Department of CSE (B.Tech Academic Project)
+October 2024 - Present
+* Guided a team of three classmates through structural design and UI planning.
+* Coded frontend panels and handled responsive state layouts.
+
+ACADEMIC PROJECTS
+-----------------
+Uni Pool Project (Campus Ride-Sharing Web Portal)
+* Technologies: React, Node.js, Express, Socket.io, SQLite
+* Description: Created a campus ride-sharing and carpooling helper for university students, facilitating travel cost splitting and route coordination.
+
+Portfolio Website
+* Technologies: HTML5, CSS3, JavaScript, Scroll Animations
+* Description: Designed a responsive personal portfolio with interactive CSS micro-animations, skill indicators, and validated contact forms.
+
+ACTIVITIES & CREDENTIALS
+------------------------
+* NPTEL Programming in Java (Elite, 82%)
+* Web Development Internship Certificate (EdiGlobe)
+* Web Development Project Completion Certificate
+* Nation Building Case Study Competition 2026 Participation Certificate
+======================================================================
